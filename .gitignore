@@ -1,25 +1,45 @@
 # Python
 __pycache__/
 *.py[cod]
-*.pyo
-*.pyd
-.venv/
+*$py.class
+*.so
+.Python
+env/
 venv/
+ENV/
+build/
+dist/
+*.egg-info/
 
-# Env and secrets
+# Environment
 .env
-frontend/.env
+*.env
 
-# Node
-frontend/node_modules/
-frontend/dist/
-
-# OS / editor
-.DS_Store
+# IDE
 .vscode/
 .idea/
 *.swp
+*.swo
 
-# Temporary files
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Temp files
+*.tmp
 *.log
 .~lock.*
+
+# Test outputs
+*_extracted.json
+test*.json
+test*.csv
+test*.txt
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
