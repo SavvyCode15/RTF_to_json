@@ -1,0 +1,285 @@
+:root {
+  --bg-deep: #064276;
+  --bg-main: #0d5ba1;
+  --surface: #f5f8fc;
+  --surface-border: #dce5f0;
+  --text-main: #0b1f38;
+  --muted: #5c6f86;
+  --accent: #1da8c5;
+  --accent-dark: #0e4f93;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text-main);
+  background: linear-gradient(180deg, var(--bg-deep), var(--bg-main));
+  overflow-x: hidden;
+}
+
+.app-root {
+  min-height: 100vh;
+  overflow-x: hidden;
+  width: 100%;
+  max-width: 100vw;
+}
+
+.top-header {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 24px;
+  background: linear-gradient(90deg, #0a4681, #0b60b3);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  width: 100%;
+  max-width: 100%;
+}
+
+.brand-wrap {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: var(--white);
+  min-width: 0;
+  max-width: 100%;
+  flex: 1;
+}
+
+.brand-wrap > div {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.logo {
+  width: 230px;
+  height: 64px;
+  object-fit: contain;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 6px;
+}
+
+.brand-wrap h1 {
+  margin: 0;
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+}
+
+.brand-wrap p {
+  margin: 4px 0 0;
+  font-size: 16px;
+  opacity: 0.92;
+}
+
+.content-shell {
+  max-width: 1480px;
+  margin: 0 auto;
+  padding: 18px;
+  display: grid;
+  gap: 14px;
+  width: 100%;
+  min-width: 0;
+  overflow-x: hidden;
+}
+
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+  border-radius: 16px;
+  padding: 16px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.controls-panel {
+  display: grid;
+  gap: 12px;
+}
+
+.control-head h2 {
+  margin: 0;
+  font-size: 28px;
+  color: #0f2f57;
+}
+
+.control-head p {
+  margin: 6px 0 0;
+  color: var(--muted);
+}
+
+.control-row {
+  display: grid;
+  gap: 8px;
+}
+
+label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+input[type='password'],
+input[type='file'] {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid #bfd0e3;
+  background: white;
+  padding: 11px 12px;
+}
+
+.mode-switch {
+  display: flex;
+  gap: 8px;
+}
+
+.mode-switch button,
+.upload-block button {
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-weight: 700;
+  cursor: pointer;
+  background: #d9e4f3;
+  color: #11345d;
+}
+
+.mode-switch button.active {
+  background: linear-gradient(90deg, var(--accent-dark), #2377c7);
+  color: white;
+}
+
+.upload-block {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.upload-block button {
+  background: linear-gradient(90deg, var(--accent-dark), var(--accent));
+  color: white;
+  white-space: nowrap;
+}
+
+.upload-block button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(170px, 1fr));
+  gap: 10px;
+}
+
+.metrics-grid div {
+  background: #fff;
+  border: 1px solid #d7e1ef;
+  border-radius: 12px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.metrics-grid span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.metrics-grid strong {
+  font-size: 18px;
+}
+
+.table-wrap {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+
+table {
+  width: max-content;
+  max-width: none;
+  min-width: 1200px;
+  border-collapse: collapse;
+  background: white;
+  border: 1px solid #d5e0ef;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+th,
+td {
+  text-align: left;
+  border-bottom: 1px solid #e5edf7;
+  padding: 10px;
+  font-size: 13px;
+  vertical-align: top;
+  white-space: nowrap;
+}
+
+th {
+  background: #eef4fb;
+  color: #24486f;
+}
+
+pre {
+  margin: 0;
+  max-height: 380px;
+  overflow: auto;
+  background: #0e2240;
+  color: #e5effd;
+  border-radius: 12px;
+  padding: 14px;
+  font-size: 12px;
+}
+
+.error {
+  color: #b1173e;
+  font-weight: 600;
+  margin: 0;
+}
+
+.empty {
+  color: var(--muted);
+}
+
+@media (max-width: 940px) {
+  .top-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .brand-wrap {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .brand-wrap h1 {
+    font-size: 26px;
+  }
+
+  .logo {
+    width: 210px;
+    height: 62px;
+  }
+
+  .upload-block {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .metrics-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}

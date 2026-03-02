@@ -1,0 +1,60 @@
+{
+  "document_type": "Inter Office Correspondence - MHCL",
+  "date": "1st April 2024",
+  "from": "Rakhi Garg",
+  "account_manager": "Amit Kumar Gupta",
+  "subject": "Corporate Agreement with Jieqin Technologies India Pvt. Ltd.",
+  "services_available_in": "Pan Max , BLK ,Nanawati",
+  "company_details": {
+    "name": "Jieqin Technologies India Pvt. Ltd.",
+    "contact_person": "Mr Sunil Yadav",
+    "address": "B-9,9,10, Hosiery Complex, Phase-2, Noida, Uttar Pradesh 201305",
+    "phone": "9911223345",
+    "email": "",
+    "number_of_employees": "1000",
+    "tpa_name": "MD India / Star Health",
+    "pan_no": "",
+    "tin_no": "",
+    "tan_no": ""
+  },
+  "services_offered": {
+    "hospitalization": "10% Discount on Room Rent , Investigations and Diagnostics (Not applicable for TPA routed case)",
+    "opd": [
+      "15% Discount on Diagnostics, Investigations & Consultation, Procedures"
+    ],
+    "dental": "10% Discount on Procedures/Investigations. (Excluding Outsourcing items, Comsumables, Pharmacy,and Implants)",
+    "eye": "10% Discount on Procedures/Investigations. (Excluding Outsourcing items, Comsumables, Pharmacy,and Implants)",
+    "php": "20% Discount on Standard preventive Health Packages(PHPs)",
+    "home_care_services": [
+      "10% Discount on Homecare Sample collection (Free pick up)",
+      "10% DISOCUNT ON  Physiotherapy (Minimum 7 sessions)",
+      "25% Disocunt on X Ray",
+      "10% DISOCUNT ON  Nursing (Minimum 7 sessions)",
+      "10% DISOCUNT ON  Patient care assistance (Minimum 7 sessions)"
+    ],
+    "other_services": [
+      "ER: 10% Discount on Procedures/Investigations.",
+      "Radiation Therapy/ Pet scan: 20% Discount",
+      "Nuclear medicine : 15% Disscount"
+    ]
+  },
+  "agreement_terms": {
+    "validity": "31st March 2025 (Auto renewal)",
+    "tariff_applicable": "Standard Tariff",
+    "documents_required": "1) OPD-IPD: Company Id Card ,Authorisation Letter, Email",
+    "credit_facility_employees": "Yes, As per Mail",
+    "credit_facility_dependents": "Yes, As per Mail",
+    "reports": "Handover to Company",
+    "services_availed_by": "Employees and Student Dependents as per their company policy",
+    "channel_partner": "Corporate"
+  },
+  "packages": [
+    "Max Standard Packages- Max Vaishali & Noida"
+  ],
+  "investigations": [
+    "Radiation Therapy/ Pet scan",
+    "Nuclear medicine"
+  ],
+  "prepared_by": "Amit Kumar Gupta",
+  "approved_by": "Rakhi Garg"
+}

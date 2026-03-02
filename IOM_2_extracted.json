@@ -1,0 +1,51 @@
+{
+  "document_type": "Inter Office Memo",
+  "date": "18-Apr-25",
+  "from": "Rajesh Saxena",
+  "account_manager": "",
+  "subject": "CLINICAL TRIAL AGREEMENT WITH Max Super Speciality Hospital, SAKET (A unit of Max Healthcare Institute Limited)",
+  "services_available_in": "",
+  "company_details": {
+    "name": "NOVARTIS HEALTHCARE LTD.",
+    "contact_person": "ASHISH YADAV",
+    "address": "",
+    "phone": "+91 9408352273",
+    "email": "ashish-1.yadav_ext@novartis.com",
+    "number_of_employees": "",
+    "tpa_name": "",
+    "pan_no": "",
+    "tin_no": "",
+    "tan_no": ""
+  },
+  "services_offered": {
+    "hospitalization": "",
+    "opd": [
+      "OPD",
+      "IPD",
+      "diagnostics and Investigation (as per actual tariff)"
+    ],
+    "dental": "",
+    "eye": "",
+    "php": "PHP",
+    "home_care_services": [],
+    "other_services": [
+      "Triage services"
+    ]
+  },
+  "agreement_terms": {
+    "validity": "31.12.2025",
+    "tariff_applicable": "Max Tariff Jan' 2025",
+    "documents_required": "Credit request mail from specific study coordinator",
+    "credit_facility_employees": "",
+    "credit_facility_dependents": "",
+    "reports": "",
+    "services_availed_by": "R & D as per actual basis",
+    "channel_partner": ""
+  },
+  "packages": [],
+  "investigations": [
+    "diagnostics and Investigation (as per actual tariff)"
+  ],
+  "prepared_by": "Mr. Pawan Sharma",
+  "approved_by": "Rajesh Saxena"
+}

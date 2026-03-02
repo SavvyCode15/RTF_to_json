@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="72" viewBox="0 0 260 72">
+  <rect x="1" y="1" width="258" height="70" rx="14" fill="#ffffff" stroke="#cdd6e6"/>
+  <rect x="14" y="14" width="44" height="44" rx="8" fill="#0b4f91"/>
+  <path d="M36 22l4 8h8l-6 5 2 9-8-5-8 5 2-9-6-5h8z" fill="#2bc4bf"/>
+  <text x="70" y="43" fill="#0b4f91" font-size="24" font-family="Arial, sans-serif" font-weight="700">YOUR LOGO</text>
+</svg>

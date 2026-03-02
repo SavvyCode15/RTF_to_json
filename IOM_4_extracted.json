@@ -1,0 +1,46 @@
+{
+  "document_type": "Inter Office Memo",
+  "date": "1st nov 2025",
+  "from": "Rakhi Garg",
+  "account_manager": "Dr Namrata Singh",
+  "subject": "Renewal Agreement with Vishal Mega Mart Pvt.LTD",
+  "services_available_in": "MHC - Pan Max,BLK,Nanavati",
+  "company_details": {
+    "name": "Vishal Mega Mart Pvt.LTD",
+    "contact_person": "Mr. Praveen Dhaiya",
+    "address": "5th Floor, Plot No 184, Platinum Tower,Modelama Building,Udyog Vihar Phase 1, Gurgaon-122016",
+    "phone": "9654776620",
+    "email": "praveen.kumar@vishalwholesale.co.in",
+    "number_of_employees": "500",
+    "tpa_name": "Vipul",
+    "pan_no": "AAGCM7158Q",
+    "tin_no": "6941936528",
+    "tan_no": ""
+  },
+  "services_offered": {
+    "hospitalization": "10% Discount on Room Rent and Diagnostics, Investigations (Only Applicable for NON TPA cases)",
+    "opd": [
+      "20% Discount on Diagnostics and Investigations",
+      "20% Discount on Consultations"
+    ],
+    "dental": "15% Discount on Dental Procedures (Not applicable for TPA routed case)",
+    "eye": "15% Discount on Eye Procedures (Not applicable for TPA routed case)",
+    "php": "20% Discount on PHPs",
+    "home_care_services": [],
+    "other_services": []
+  },
+  "agreement_terms": {
+    "validity": "31st Dec, 2030 (auto renewal)",
+    "tariff_applicable": "Standard Tariff",
+    "documents_required": "ID Card",
+    "credit_facility_employees": "Direct Payment/Credit only on behalf of Authoriation letter",
+    "credit_facility_dependents": "Direct Payment",
+    "reports": "Reports to be handed over to the Employee directly.",
+    "services_availed_by": "Employees & Dependants",
+    "channel_partner": "Corporate"
+  },
+  "packages": [],
+  "investigations": [],
+  "prepared_by": "Dr Namrata Singh",
+  "approved_by": "Rakhi Garg"
+}

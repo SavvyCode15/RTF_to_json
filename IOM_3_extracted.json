@@ -1,0 +1,111 @@
+{
+  "document_type": "Inter Office Correspondence - MHCL",
+  "date": "25th NOV 2025",
+  "from": "Rakhi Garg",
+  "account_manager": "Abhishek",
+  "subject": "Corporate Agreement with PASHUPATI ECOTEX LLP",
+  "services_available_in": "MHC - Panchsheel, PPA, Noida, MSSH East Block and West Block, Gurgaon, PPG, Shalimar Bagh, GNDA, Mohali, Bhatinda, DDN, GNDA, VSH, MSSSH",
+  "company_details": {
+    "name": "PASHUPATI ECOTEX LLP",
+    "contact_person": "Mr. Raman Oberoi",
+    "address": "412/1 Min extended Lal Dora, Mundka Village, New Delhi-110041",
+    "phone": "",
+    "email": "Raman Oberoi <chro@jageram.com>",
+    "number_of_employees": "500+",
+    "tpa_name": "",
+    "pan_no": "",
+    "tin_no": "",
+    "tan_no": ""
+  },
+  "services_offered": {
+    "hospitalization": "10% discount on room rent, Investigation and diagnostics",
+    "opd": [
+      "10% Discount on Diagnostics and Investigations",
+      "10% Discount on Consultations"
+    ],
+    "dental": "10% Discount on Dental Procedures (Not applicable for TPA routed case)",
+    "eye": "10% Discount on Eye Procedures (Not applicable for TPA routed case)",
+    "php": "10% Discount on the below mentioned PHP Packages except the basic screening package",
+    "home_care_services": [],
+    "other_services": []
+  },
+  "agreement_terms": {
+    "validity": "31st Dec, 2026",
+    "tariff_applicable": "",
+    "documents_required": "Company ID Card/ Company Id Card",
+    "credit_facility_employees": "No Credit Facility",
+    "credit_facility_dependents": "No Credit Facility",
+    "reports": "In case of direct payment hand over the reports directly",
+    "services_availed_by": "Employees and Dependents",
+    "channel_partner": "Corporate"
+  },
+  "packages": [
+    {
+      "name": "Customized Givaudan Package",
+      "price": "Rs 5000",
+      "tests": [
+        {
+          "name": "Complete Blood Count (CBC) with ESR"
+        },
+        {
+          "name": "Sugar / Diabetic Profile - Fasting Blood Sugar (FBS)"
+        },
+        {
+          "name": "Sugar / Diabetic Profile - Post prandial Blood Sugar (PPBS)"
+        },
+        {
+          "name": "HBA1C"
+        },
+        {
+          "name": "Physical Examination (HT, WT, BP, BMI)"
+        },
+        {
+          "name": "Liver function test with GGT (SGOT, SGPT, Bilirubin (Total, Direct & Indirect), GGT, Serum and Total Protein, Alkaline Phosphate, Albumin, Globulin, A/G Ratio, LDH)"
+        },
+        {
+          "name": "Chest X-Ray"
+        },
+        {
+          "name": "Complete Lipid Profile (Total Cholesterol, HDL, LDL, VLDL, Triglycerides, LDL/HDL Ratio, Cholesterol /HDL Ratio)"
+        },
+        {
+          "name": "Kidney Function Tests - Creatinine +Blood Urea with Uric Acid"
+        },
+        {
+          "name": "ECG"
+        },
+        {
+          "name": "Thyroid Profile (TSH, T3, T4)"
+        },
+        {
+          "name": "Cancer Screening - PSA for Male(Prostate Specific Antigen) / PAP Smear for Female"
+        },
+        {
+          "name": "Complete Urine Routine Test"
+        },
+        {
+          "name": "Radiology - Ultrasound Whole Abdomen (USG) Whole Abdomen"
+        },
+        {
+          "name": "Physician Consultation (GP)"
+        },
+        {
+          "name": "Opthal Consultation"
+        },
+        {
+          "name": "Dental Consultation"
+        },
+        {
+          "name": "Dietician Consultation"
+        },
+        {
+          "name": "Bone Dexa Spine (BMD)",
+          "price": "Rs 5000"
+        }
+      ]
+    }
+  ],
+  "investigations": [],
+  "prepared_by": "",
+  "approved_by": ""
+}
